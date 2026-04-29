@@ -1,0 +1,18 @@
+✅ Fixed group Juz auto gnerate 
+
+✅ Add FUNCTION TO RESET BUTTON  
+ 
+✅ hijri date
+
+✅ changed khatma number from label to FUNCTION 
+
+✅ Edeit member FUNCTION 
+
+✅ itegrated whatsapp Api to send messege in Group 
+
+♦️ delete member FUNCTION
+
+♦️ search for member
+
+♦️ Add whatsapp number for members
+
